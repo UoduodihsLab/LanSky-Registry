@@ -9,7 +9,7 @@
     "ko": "스카이라이트 마켓"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "Micro-Browser v3 远端插件市场：从官方或自定义源浏览、SHA-256 校验安装并热重载 .lanplugin.zip",
   "descriptions": {
     "en": "Pure-protocol remote registry client with SHA-256 verification and async bezel install progress",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": true,
   "defaultEnabled": true,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
-  "sha256": "de3e119a994056933ff2454ccfdaae38e790034769ad172b9b6f8e39e23041e5",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-market",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
+  "sha256": "ff9edbfe04b5463cc265b4118b9dbc5dbbf4bed16bb74c2cc4a5c41949ada3a9",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-market",
   "permissions": [
     "net",
     "fs"

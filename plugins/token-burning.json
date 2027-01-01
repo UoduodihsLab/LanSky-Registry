@@ -9,7 +9,7 @@
     "ko": "토큰 연소 중"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "混合架构（外部采集 + JSC 火焰画布）：监控 Antigravity / Claude Code / Codex Token 速率、缓存命中率与爆燃余烬粒子",
   "descriptions": {
     "en": "Antigravity / Claude Code / Codex live token burn, cache hit rate, 5h/7d quotas & blazing ember flame",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
-  "sha256": "04231c394ade449a9a7620bbc5863fefb993d9b8f29953ad17aaa6ad1a0a6cf5",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
+  "sha256": "8aece3e2b63a9048930ea6772e4d2beac223d2d94cfcd3693253e15c71f65124",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-token-burning",
   "permissions": [
     "storage",
     "system"

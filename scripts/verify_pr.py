@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Security auditor for LanPlayer-Registry pull requests.
+"""Security auditor for LanSky-Registry pull requests.
 
 Never auto-merges. Downloads referenced .lanplugin.zip archives, verifies SHA-256,
 scans for Zip Slip / symlinks / manifest mismatches, highlights sensitive permissions,
@@ -26,7 +26,7 @@ SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 MAX_BYTES = 32 * 1024 * 1024
 HIGH_RISK_PERMS = {"fs", "net", "system"}
 TEXT_EXTS = {".json", ".js", ".py", ".sh", ".txt", ".md", ".css", ".html", ".svg", ".toml", ".yaml", ".yml"}
-USER_AGENT = "LanPlayer-Registry-Auditor/3.0"
+USER_AGENT = "LanSky-Registry-Auditor/3.0"
 
 
 def download_and_hash(url: str, dest: Path) -> tuple[str, int]:
@@ -236,7 +236,7 @@ def main() -> int:
         targets = sorted(PLUGINS_DIR.glob("*.json"))
 
     sections = [
-        "## 🛡️ LanPlayer Registry Security Audit Report",
+        "## 🛡️ LanSky Registry Security Audit Report",
         "",
         "> **Human review required**: This workflow only verifies integrity and security boundaries. Merging is strictly restricted to `@Uoduodihs`.",
         "",

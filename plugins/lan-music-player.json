@@ -1,15 +1,15 @@
 {
-  "id": "local-music",
-  "name": "本地无损音乐",
+  "id": "lan-music-player",
+  "name": "Lan Music Player",
   "names": {
-    "en": "Local Lossless Music",
-    "zh-Hans": "本地无损音乐",
+    "en": "Lan Music Player",
+    "zh-Hans": "Lan Music Player（本地无损音乐）",
     "ja": "ローカル無損失音楽",
     "ru": "Локальный Lossless",
     "ko": "로컬 무손실 음악"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
   "descriptions": {
     "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music/releases/download/v3.0.0/local-music-3.0.0.lanplugin.zip",
-  "sha256": "949261aa402fee29b9e9c1cbdf12e7c73c9505f902a51d147eabed974c7d477d",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.0.0/lan-music-player-3.0.0.lanplugin.zip",
+  "sha256": "425b3a7cf8d5707f421ba2e77a5c66efb87a67c1cca89333d8b18299f824f7a0",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player",
   "permissions": [
     "audio",
     "media",

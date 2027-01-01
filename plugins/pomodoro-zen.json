@@ -9,7 +9,7 @@
     "ko": "젠 포모도로"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "纯 JSC 静谧全屏专注倒计时：零频谱干扰、呼吸极光进度条与即时启停",
   "descriptions": {
     "en": "Serene aurora-silk focus timer on the fullscreen bezel with configurable duration and zero popups",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
-  "sha256": "6c412d7f5858369681ad3d56bfbd95f8616efe7d455e2fd261504d77ae02936b",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
+  "sha256": "85e206e3ffe346103ec9a8ea9baf33b7375e59eabe51baca071d08d13fb95506",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-pomodoro-zen",
   "permissions": [
     "storage"
   ]

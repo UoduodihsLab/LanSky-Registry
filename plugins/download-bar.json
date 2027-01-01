@@ -9,7 +9,7 @@
     "ko": "리퀴드 다운로드 바"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "纯 JSC 冰蓝液态流光进度条演示与下载类插件起步模板",
   "descriptions": {
     "en": "Ice-blue obsidian liquid conduit showcase & starter template for download-progress plugins",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
-  "sha256": "d739cadbcc22272030fcb4293144e16970545b0a56c20afd070089b02c33e7ae",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
+  "sha256": "2485a97c9559872d6d9e56c16672c0c46513c893cb519c767f7bac8430638b87",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-download-bar",
   "permissions": [
     "storage"
   ]

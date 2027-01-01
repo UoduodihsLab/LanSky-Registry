@@ -32,7 +32,7 @@ jobs:
           script: |
             const fs = require('fs');
             const body = fs.readFileSync('audit-report.md', 'utf8');
-            const marker = '<!-- lanplayer-registry-audit -->';
+            const marker = '<!-- lansky-registry-audit -->';
             const fullBody = `${marker}\n${body}`;
             const { data: comments } = await github.rest.issues.listComments({
               owner: context.repo.owner,

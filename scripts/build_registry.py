@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic compiler for UoduodihsLab/LanPlayer-Registry.
+"""Deterministic compiler for UoduodihsLab/LanSky-Registry.
 
 Reads `order.json` and `plugins/*.json` and writes `registry.json` (`schemaVersion: 3`).
 Use `--check` in CI to verify `registry.json` matches `plugins/*.json` byte-for-byte.
@@ -25,7 +25,7 @@ def load_entries() -> list[dict]:
         raise ValueError(f"Missing plugins directory: {PLUGINS_DIR}")
     order_doc = json.loads(ORDER_FILE.read_text(encoding="utf-8")) if ORDER_FILE.is_file() else {}
     preferred_order = order_doc.get("order", [])
-    registry_name = order_doc.get("name", "LanPlayer Official Plugin Registry")
+    registry_name = order_doc.get("name", "LanSky Official Plugin Registry")
 
     entries_by_id = {}
     for p in sorted(PLUGINS_DIR.glob("*.json")):

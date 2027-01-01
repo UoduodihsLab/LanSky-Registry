@@ -9,7 +9,7 @@
     "ko": "스카이라이트 날씨 및 달 위상"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "纯 JSC 背景层画布插件：基于原生 Canvas 原语自绘晴夜星月、细雨、冬雪与晚霞（内核零天气代码）",
   "descriptions": {
     "en": "Live weather, day/night light, seasonal particles & true synodic moon phase driving the Kernel Sky Canvas",
@@ -25,9 +25,9 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
-  "sha256": "5cb98cbc63eaa7f0c339a31edab206a15d6be40b864b4a5532b293cf564c3fab",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
+  "sha256": "909754f8320ee54a7cfba6a01d30bbe716931f04e24ac53c281c5c717117c38a",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-sky-atmosphere",
   "permissions": [
     "net",
     "storage"

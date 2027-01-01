@@ -1,19 +1,19 @@
 {
   "schemaVersion": 3,
-  "name": "LanPlayer Official Plugin Registry",
+  "name": "LanSky Official Plugin Registry",
   "plugins": [
     {
-      "id": "local-music",
-      "name": "本地无损音乐",
+      "id": "lan-music-player",
+      "name": "Lan Music Player",
       "names": {
-        "en": "Local Lossless Music",
-        "zh-Hans": "本地无损音乐",
+        "en": "Lan Music Player",
+        "zh-Hans": "Lan Music Player（本地无损音乐）",
         "ja": "ローカル無損失音楽",
         "ru": "Локальный Lossless",
         "ko": "로컬 무손실 음악"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
       "descriptions": {
         "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
@@ -29,9 +29,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music/releases/download/v3.0.0/local-music-3.0.0.lanplugin.zip",
-      "sha256": "949261aa402fee29b9e9c1cbdf12e7c73c9505f902a51d147eabed974c7d477d",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.0.0/lan-music-player-3.0.0.lanplugin.zip",
+      "sha256": "425b3a7cf8d5707f421ba2e77a5c66efb87a67c1cca89333d8b18299f824f7a0",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player",
       "permissions": [
         "audio",
         "media",
@@ -50,7 +50,7 @@
         "ko": "스카이라이트 날씨 및 달 위상"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "纯 JSC 背景层画布插件：基于原生 Canvas 原语自绘晴夜星月、细雨、冬雪与晚霞（内核零天气代码）",
       "descriptions": {
         "en": "Live weather, day/night light, seasonal particles & true synodic moon phase driving the Kernel Sky Canvas",
@@ -66,9 +66,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
-      "sha256": "5cb98cbc63eaa7f0c339a31edab206a15d6be40b864b4a5532b293cf564c3fab",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
+      "sha256": "909754f8320ee54a7cfba6a01d30bbe716931f04e24ac53c281c5c717117c38a",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-sky-atmosphere",
       "permissions": [
         "net",
         "storage"
@@ -85,7 +85,7 @@
         "ko": "토큰 연소 중"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "混合架构（外部采集 + JSC 火焰画布）：监控 Antigravity / Claude Code / Codex Token 速率、缓存命中率与爆燃余烬粒子",
       "descriptions": {
         "en": "Antigravity / Claude Code / Codex live token burn, cache hit rate, 5h/7d quotas & blazing ember flame",
@@ -101,9 +101,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
-      "sha256": "04231c394ade449a9a7620bbc5863fefb993d9b8f29953ad17aaa6ad1a0a6cf5",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
+      "sha256": "8aece3e2b63a9048930ea6772e4d2beac223d2d94cfcd3693253e15c71f65124",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-token-burning",
       "permissions": [
         "storage",
         "system"
@@ -120,7 +120,7 @@
         "ko": "스카이라이트 마켓"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "Micro-Browser v3 远端插件市场：从官方或自定义源浏览、SHA-256 校验安装并热重载 .lanplugin.zip",
       "descriptions": {
         "en": "Pure-protocol remote registry client with SHA-256 verification and async bezel install progress",
@@ -136,9 +136,9 @@
       "official": true,
       "autoInstall": true,
       "defaultEnabled": true,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
-      "sha256": "de3e119a994056933ff2454ccfdaae38e790034769ad172b9b6f8e39e23041e5",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-market",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
+      "sha256": "ff9edbfe04b5463cc265b4118b9dbc5dbbf4bed16bb74c2cc4a5c41949ada3a9",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-market",
       "permissions": [
         "net",
         "fs"
@@ -155,7 +155,7 @@
         "ko": "Mac 연산 펄스"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "零 JSC 外部微件：直接输出纯 JSON 节点树，在黑条右翼静默展示本机 Load Average",
       "descriptions": {
         "en": "Quiet right-wing companion widget showing live macOS load average alongside any Stage plugin",
@@ -171,9 +171,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
-      "sha256": "fc79a8c38052d0a867cc160dcb6dd809aa42e992803b38ccc13e716818be4588",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
+      "sha256": "eba4fb085477c02efa9e322d819c312dad9bfe2437ac295cccc9646daa9dfe53",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-mac-pulse",
       "permissions": []
     },
     {
@@ -187,7 +187,7 @@
         "ko": "젠 포모도로"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "纯 JSC 静谧全屏专注倒计时：零频谱干扰、呼吸极光进度条与即时启停",
       "descriptions": {
         "en": "Serene aurora-silk focus timer on the fullscreen bezel with configurable duration and zero popups",
@@ -203,9 +203,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
-      "sha256": "6c412d7f5858369681ad3d56bfbd95f8616efe7d455e2fd261504d77ae02936b",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
+      "sha256": "85e206e3ffe346103ec9a8ea9baf33b7375e59eabe51baca071d08d13fb95506",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-pomodoro-zen",
       "permissions": [
         "storage"
       ]
@@ -221,7 +221,7 @@
         "ko": "리퀴드 다운로드 바"
       },
       "version": "3.0.0",
-      "author": "LanPlayer Official",
+      "author": "LanSky Official",
       "description": "纯 JSC 冰蓝液态流光进度条演示与下载类插件起步模板",
       "descriptions": {
         "en": "Ice-blue obsidian liquid conduit showcase & starter template for download-progress plugins",
@@ -237,9 +237,9 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
-      "sha256": "d739cadbcc22272030fcb4293144e16970545b0a56c20afd070089b02c33e7ae",
-      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
+      "sha256": "2485a97c9559872d6d9e56c16672c0c46513c893cb519c767f7bac8430638b87",
+      "homepage": "https://github.com/UoduodihsLab/lansky-plugin-download-bar",
       "permissions": [
         "storage"
       ]

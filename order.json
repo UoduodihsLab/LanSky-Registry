@@ -1,7 +1,7 @@
 {
-  "name": "LanPlayer Official Plugin Registry",
+  "name": "LanSky Official Plugin Registry",
   "order": [
-    "local-music",
+    "lan-music-player",
     "sky-atmosphere",
     "token-burning",
     "market",

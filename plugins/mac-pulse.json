@@ -9,7 +9,7 @@
     "ko": "Mac 연산 펄스"
   },
   "version": "3.0.0",
-  "author": "LanPlayer Official",
+  "author": "LanSky Official",
   "description": "零 JSC 外部微件：直接输出纯 JSON 节点树，在黑条右翼静默展示本机 Load Average",
   "descriptions": {
     "en": "Quiet right-wing companion widget showing live macOS load average alongside any Stage plugin",
@@ -25,8 +25,8 @@
   "official": true,
   "autoInstall": false,
   "defaultEnabled": false,
-  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
-  "sha256": "fc79a8c38052d0a867cc160dcb6dd809aa42e992803b38ccc13e716818be4588",
-  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse",
+  "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
+  "sha256": "eba4fb085477c02efa9e322d819c312dad9bfe2437ac295cccc9646daa9dfe53",
+  "homepage": "https://github.com/UoduodihsLab/lansky-plugin-mac-pulse",
   "permissions": []
 }

@@ -1,6 +1,6 @@
-# LanPlayer Official Plugin Registry
+# LanSky Official Plugin Registry
 
-The official, security-gated plugin index for [**LanPlayer**](https://github.com/UoduodihsLab/LanPlayer) (Micro-Browser Protocol v3).
+The official, security-gated plugin index for [**LanSky**](https://github.com/UoduodihsLab/LanSky) (Micro-Browser Protocol v3).
 
 > **Zero plugin source code, zero `.zip` binaries in Git.**
 > Every plugin lives in its own independent repository and publishes immutable versioned `.lanplugin.zip` artifacts via GitHub Releases. This repository holds only audited metadata (`plugins/<id>.json`) and the compiled `registry.json`.
@@ -8,7 +8,7 @@ The official, security-gated plugin index for [**LanPlayer**](https://github.com
 ## Anti-Poisoning Security Model
 
 1. **Human-Only Merge Gate**: Protected `main` branch with `CODEOWNERS` (`@Uoduodihs`). No automated publishing, no auto-merge, and no tracking of mutable `latest` URLs.
-2. **Pinned SHA-256**: Every entry locks an exact HTTPS release URL and its 64-character SHA-256 digest. LanPlayer verifies this digest with `CryptoKit` before installation.
+2. **Pinned SHA-256**: Every entry locks an exact HTTPS release URL and its 64-character SHA-256 digest. LanSky verifies this digest with `CryptoKit` before installation.
 3. **Automated PR Security Auditor**: Every PR runs `scripts/verify_pr.py` to download the archive, verify SHA-256, reject Zip Slip/symlinks, assert `manifest.json` parity, flag sensitive permissions (`external`/`hybrid`, `fs`/`net`/`system`), and generate a code diff against the previous release.
 
 ## Submitting or Updating a Plugin
@@ -21,5 +21,5 @@ The official, security-gated plugin index for [**LanPlayer**](https://github.com
 ## Registry Endpoint
 
 ```text
-https://raw.githubusercontent.com/UoduodihsLab/LanPlayer-Registry/main/registry.json
+https://raw.githubusercontent.com/UoduodihsLab/LanSky-Registry/main/registry.json
 ```
