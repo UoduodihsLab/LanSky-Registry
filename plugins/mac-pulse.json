@@ -1,0 +1,32 @@
+{
+  "id": "mac-pulse",
+  "name": "Mac 算力脉搏",
+  "names": {
+    "en": "Mac Compute Pulse",
+    "zh-Hans": "Mac 算力脉搏",
+    "ja": "Mac 負荷パルス",
+    "ru": "Пульс CPU Mac",
+    "ko": "Mac 연산 펄스"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "零 JSC 外部微件：直接输出纯 JSON 节点树，在黑条右翼静默展示本机 Load Average",
+  "descriptions": {
+    "en": "Quiet right-wing companion widget showing live macOS load average alongside any Stage plugin",
+    "zh-Hans": "右翼伴随微件：与任意主舞台插件和平共存，实时显示本机 Load Average",
+    "ja": "あらゆるメインステージと共存する右翼ウィジェット・リアルタイム負荷表示",
+    "ru": "Тихий виджет справа: показывает загрузку CPU без конфликта со сценой",
+    "ko": "모든 스테이지와 공존하는 우측 위젯 · 실시간 시스템 부하 표시"
+  },
+  "mode": "external",
+  "layer": "widget",
+  "symbol": "cpu",
+  "accentHex": "#A78BFA",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
+  "sha256": "fc79a8c38052d0a867cc160dcb6dd809aa42e992803b38ccc13e716818be4588",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse",
+  "permissions": []
+}

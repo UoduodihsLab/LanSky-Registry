@@ -1,0 +1,35 @@
+{
+  "id": "token-burning",
+  "name": "Token 在燃烧",
+  "names": {
+    "en": "Token Burning",
+    "zh-Hans": "Token 在燃烧",
+    "ja": "Token 燃焼中",
+    "ru": "Горение токенов",
+    "ko": "토큰 연소 중"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "混合架构（外部采集 + JSC 火焰画布）：监控 Antigravity / Claude Code / Codex Token 速率、缓存命中率与爆燃余烬粒子",
+  "descriptions": {
+    "en": "Antigravity / Claude Code / Codex live token burn, cache hit rate, 5h/7d quotas & blazing ember flame",
+    "zh-Hans": "兼容 Antigravity / Claude Code / Codex：Hooks 零轮询推送、速率/缓存命中率、5h/周额度与爆燃余烬",
+    "ja": "Antigravity / Claude Code / Codex のリアルタイム消費速度・キャッシュ命中率・枠監視",
+    "ru": "Телеметрия токенов Antigravity / Claude Code / Codex, кэш-хит и квоты 5ч/7д",
+    "ko": "Antigravity / Claude Code / Codex 실시간 토큰 속도, 캐시 적중률 및 5h/주간 한도 모니터링"
+  },
+  "mode": "hybrid",
+  "layer": "stage",
+  "symbol": "flame.fill",
+  "accentHex": "#FF6B35",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
+  "sha256": "04231c394ade449a9a7620bbc5863fefb993d9b8f29953ad17aaa6ad1a0a6cf5",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning",
+  "permissions": [
+    "storage",
+    "system"
+  ]
+}

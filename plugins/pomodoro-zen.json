@@ -1,0 +1,34 @@
+{
+  "id": "pomodoro-zen",
+  "name": "静谧番茄专注",
+  "names": {
+    "en": "Zen Pomodoro",
+    "zh-Hans": "静谧番茄专注",
+    "ja": "静寂ポモドーロ",
+    "ru": "Дзен-Помодоро",
+    "ko": "젠 포모도로"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "纯 JSC 静谧全屏专注倒计时：零频谱干扰、呼吸极光进度条与即时启停",
+  "descriptions": {
+    "en": "Serene aurora-silk focus timer on the fullscreen bezel with configurable duration and zero popups",
+    "zh-Hans": "极光丝绸全屏专注倒计时，支持自定义时长，零弹窗安静陪伴",
+    "ja": "全画面ベゼルで静かに進むオーロラ集中タイマー（時間設定対応）",
+    "ru": "Спокойный таймер фокусировки с настраиваемой длительностью без всплывающих окон",
+    "ko": "전체 화면 베젤에서 조용히 흐르는 오로라 집중 타이머 (시간 설정 가능)"
+  },
+  "mode": "jsc",
+  "layer": "stage",
+  "symbol": "timer",
+  "accentHex": "#34D399",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
+  "sha256": "6c412d7f5858369681ad3d56bfbd95f8616efe7d455e2fd261504d77ae02936b",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen",
+  "permissions": [
+    "storage"
+  ]
+}

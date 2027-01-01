@@ -1,0 +1,35 @@
+{
+  "id": "market",
+  "name": "天窗插件市场",
+  "names": {
+    "en": "Skylight Plugin Market",
+    "zh-Hans": "天窗插件市场",
+    "ja": "スカイライト市場",
+    "ru": "Каталог плагинов",
+    "ko": "스카이라이트 마켓"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "Micro-Browser v3 远端插件市场：从官方或自定义源浏览、SHA-256 校验安装并热重载 .lanplugin.zip",
+  "descriptions": {
+    "en": "Pure-protocol remote registry client with SHA-256 verification and async bezel install progress",
+    "zh-Hans": "纯协议远端插件市场：SHA-256 校验、自定义源订阅与黑条异步下载进度",
+    "ja": "SHA-256 検証・カスタムソース対応の純プロトコル市場プラグイン",
+    "ru": "Клиент удалённого реестра с проверкой SHA-256 и фоновой установкой",
+    "ko": "SHA-256 검증 및 커스텀 소스를 지원하는 원격 플러그인 마켓"
+  },
+  "mode": "external",
+  "layer": "service",
+  "symbol": "square.grid.2x2.fill",
+  "accentHex": "#818CF8",
+  "official": true,
+  "autoInstall": true,
+  "defaultEnabled": true,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
+  "sha256": "de3e119a994056933ff2454ccfdaae38e790034769ad172b9b6f8e39e23041e5",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-market",
+  "permissions": [
+    "net",
+    "fs"
+  ]
+}

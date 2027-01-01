@@ -1,0 +1,37 @@
+{
+  "id": "local-music",
+  "name": "本地无损音乐",
+  "names": {
+    "en": "Local Lossless Music",
+    "zh-Hans": "本地无损音乐",
+    "ja": "ローカル無損失音楽",
+    "ru": "Локальный Lossless",
+    "ko": "로컬 무손실 음악"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
+  "descriptions": {
+    "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
+    "zh-Hans": "本地与 NAS 无损音乐播放（FLAC/ALAC/WAV）、星尘歌词与实时频谱（可随时卸载替换）",
+    "ja": "ローカル / NAS ロスレス音楽・星屑歌詞・リアルタイム波形（着脱可能）",
+    "ru": "Локальный и NAS Lossless-плеер, синхронная лирика и спектр (удаляемый плагин)",
+    "ko": "로컬 / NAS 무손실 오디오, 별빛 가사 및 실시간 파형 (설치·제거 가능)"
+  },
+  "mode": "jsc",
+  "layer": "stage",
+  "symbol": "music.note",
+  "accentHex": "#60A5FA",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music/releases/download/v3.0.0/local-music-3.0.0.lanplugin.zip",
+  "sha256": "949261aa402fee29b9e9c1cbdf12e7c73c9505f902a51d147eabed974c7d477d",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music",
+  "permissions": [
+    "audio",
+    "media",
+    "fs",
+    "storage"
+  ]
+}

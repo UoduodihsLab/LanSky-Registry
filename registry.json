@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 3,
+  "name": "LanPlayer Official Plugin Registry",
+  "plugins": [
+    {
+      "id": "local-music",
+      "name": "本地无损音乐",
+      "names": {
+        "en": "Local Lossless Music",
+        "zh-Hans": "本地无损音乐",
+        "ja": "ローカル無損失音楽",
+        "ru": "Локальный Lossless",
+        "ko": "로컬 무손실 음악"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
+      "descriptions": {
+        "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
+        "zh-Hans": "本地与 NAS 无损音乐播放（FLAC/ALAC/WAV）、星尘歌词与实时频谱（可随时卸载替换）",
+        "ja": "ローカル / NAS ロスレス音楽・星屑歌詞・リアルタイム波形（着脱可能）",
+        "ru": "Локальный и NAS Lossless-плеер, синхронная лирика и спектр (удаляемый плагин)",
+        "ko": "로컬 / NAS 무손실 오디오, 별빛 가사 및 실시간 파형 (설치·제거 가능)"
+      },
+      "mode": "jsc",
+      "layer": "stage",
+      "symbol": "music.note",
+      "accentHex": "#60A5FA",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music/releases/download/v3.0.0/local-music-3.0.0.lanplugin.zip",
+      "sha256": "949261aa402fee29b9e9c1cbdf12e7c73c9505f902a51d147eabed974c7d477d",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-local-music",
+      "permissions": [
+        "audio",
+        "media",
+        "fs",
+        "storage"
+      ]
+    },
+    {
+      "id": "sky-atmosphere",
+      "name": "天窗气象与月相",
+      "names": {
+        "en": "Skylight Atmosphere",
+        "zh-Hans": "天窗气象与月相",
+        "ja": "スカイライト気象・月齢",
+        "ru": "Небо, погода и луна",
+        "ko": "스카이라이트 날씨 및 달 위상"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "纯 JSC 背景层画布插件：基于原生 Canvas 原语自绘晴夜星月、细雨、冬雪与晚霞（内核零天气代码）",
+      "descriptions": {
+        "en": "Live weather, day/night light, seasonal particles & true synodic moon phase driving the Kernel Sky Canvas",
+        "zh-Hans": "实时天气、昼夜光影、四季微物与精确天文月相（独立背景层插件，卸载即零联网零粒子）",
+        "ja": "リアルタイム天気・昼夜光影・四季の演出・正確な月齢（着脱可能な背景プラグイン）",
+        "ru": "Погода, свет дня и ночи, сезоны и точная фаза луны (удаляемый фоновый плагин)",
+        "ko": "실시간 날씨, 주야 빛, 계절 입자 및 정확한 달 위상 (제거 가능한 배경 플러그인)"
+      },
+      "mode": "jsc",
+      "layer": "backdrop",
+      "symbol": "moon.stars.fill",
+      "accentHex": "#93C5FD",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
+      "sha256": "5cb98cbc63eaa7f0c339a31edab206a15d6be40b864b4a5532b293cf564c3fab",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere",
+      "permissions": [
+        "net",
+        "storage"
+      ]
+    },
+    {
+      "id": "token-burning",
+      "name": "Token 在燃烧",
+      "names": {
+        "en": "Token Burning",
+        "zh-Hans": "Token 在燃烧",
+        "ja": "Token 燃焼中",
+        "ru": "Горение токенов",
+        "ko": "토큰 연소 중"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "混合架构（外部采集 + JSC 火焰画布）：监控 Antigravity / Claude Code / Codex Token 速率、缓存命中率与爆燃余烬粒子",
+      "descriptions": {
+        "en": "Antigravity / Claude Code / Codex live token burn, cache hit rate, 5h/7d quotas & blazing ember flame",
+        "zh-Hans": "兼容 Antigravity / Claude Code / Codex：Hooks 零轮询推送、速率/缓存命中率、5h/周额度与爆燃余烬",
+        "ja": "Antigravity / Claude Code / Codex のリアルタイム消費速度・キャッシュ命中率・枠監視",
+        "ru": "Телеметрия токенов Antigravity / Claude Code / Codex, кэш-хит и квоты 5ч/7д",
+        "ko": "Antigravity / Claude Code / Codex 실시간 토큰 속도, 캐시 적중률 및 5h/주간 한도 모니터링"
+      },
+      "mode": "hybrid",
+      "layer": "stage",
+      "symbol": "flame.fill",
+      "accentHex": "#FF6B35",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning/releases/download/v3.0.0/token-burning-3.0.0.lanplugin.zip",
+      "sha256": "04231c394ade449a9a7620bbc5863fefb993d9b8f29953ad17aaa6ad1a0a6cf5",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-token-burning",
+      "permissions": [
+        "storage",
+        "system"
+      ]
+    },
+    {
+      "id": "market",
+      "name": "天窗插件市场",
+      "names": {
+        "en": "Skylight Plugin Market",
+        "zh-Hans": "天窗插件市场",
+        "ja": "スカイライト市場",
+        "ru": "Каталог плагинов",
+        "ko": "스카이라이트 마켓"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "Micro-Browser v3 远端插件市场：从官方或自定义源浏览、SHA-256 校验安装并热重载 .lanplugin.zip",
+      "descriptions": {
+        "en": "Pure-protocol remote registry client with SHA-256 verification and async bezel install progress",
+        "zh-Hans": "纯协议远端插件市场：SHA-256 校验、自定义源订阅与黑条异步下载进度",
+        "ja": "SHA-256 検証・カスタムソース対応の純プロトコル市場プラグイン",
+        "ru": "Клиент удалённого реестра с проверкой SHA-256 и фоновой установкой",
+        "ko": "SHA-256 검증 및 커스텀 소스를 지원하는 원격 플러그인 마켓"
+      },
+      "mode": "external",
+      "layer": "service",
+      "symbol": "square.grid.2x2.fill",
+      "accentHex": "#818CF8",
+      "official": true,
+      "autoInstall": true,
+      "defaultEnabled": true,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-market/releases/download/v3.0.0/market-3.0.0.lanplugin.zip",
+      "sha256": "de3e119a994056933ff2454ccfdaae38e790034769ad172b9b6f8e39e23041e5",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-market",
+      "permissions": [
+        "net",
+        "fs"
+      ]
+    },
+    {
+      "id": "mac-pulse",
+      "name": "Mac 算力脉搏",
+      "names": {
+        "en": "Mac Compute Pulse",
+        "zh-Hans": "Mac 算力脉搏",
+        "ja": "Mac 負荷パルス",
+        "ru": "Пульс CPU Mac",
+        "ko": "Mac 연산 펄스"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "零 JSC 外部微件：直接输出纯 JSON 节点树，在黑条右翼静默展示本机 Load Average",
+      "descriptions": {
+        "en": "Quiet right-wing companion widget showing live macOS load average alongside any Stage plugin",
+        "zh-Hans": "右翼伴随微件：与任意主舞台插件和平共存，实时显示本机 Load Average",
+        "ja": "あらゆるメインステージと共存する右翼ウィジェット・リアルタイム負荷表示",
+        "ru": "Тихий виджет справа: показывает загрузку CPU без конфликта со сценой",
+        "ko": "모든 스테이지와 공존하는 우측 위젯 · 실시간 시스템 부하 표시"
+      },
+      "mode": "external",
+      "layer": "widget",
+      "symbol": "cpu",
+      "accentHex": "#A78BFA",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse/releases/download/v3.0.0/mac-pulse-3.0.0.lanplugin.zip",
+      "sha256": "fc79a8c38052d0a867cc160dcb6dd809aa42e992803b38ccc13e716818be4588",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-mac-pulse",
+      "permissions": []
+    },
+    {
+      "id": "pomodoro-zen",
+      "name": "静谧番茄专注",
+      "names": {
+        "en": "Zen Pomodoro",
+        "zh-Hans": "静谧番茄专注",
+        "ja": "静寂ポモドーロ",
+        "ru": "Дзен-Помодоро",
+        "ko": "젠 포모도로"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "纯 JSC 静谧全屏专注倒计时：零频谱干扰、呼吸极光进度条与即时启停",
+      "descriptions": {
+        "en": "Serene aurora-silk focus timer on the fullscreen bezel with configurable duration and zero popups",
+        "zh-Hans": "极光丝绸全屏专注倒计时，支持自定义时长，零弹窗安静陪伴",
+        "ja": "全画面ベゼルで静かに進むオーロラ集中タイマー（時間設定対応）",
+        "ru": "Спокойный таймер фокусировки с настраиваемой длительностью без всплывающих окон",
+        "ko": "전체 화면 베젤에서 조용히 흐르는 오로라 집중 타이머 (시간 설정 가능)"
+      },
+      "mode": "jsc",
+      "layer": "stage",
+      "symbol": "timer",
+      "accentHex": "#34D399",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen/releases/download/v3.0.0/pomodoro-zen-3.0.0.lanplugin.zip",
+      "sha256": "6c412d7f5858369681ad3d56bfbd95f8616efe7d455e2fd261504d77ae02936b",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-pomodoro-zen",
+      "permissions": [
+        "storage"
+      ]
+    },
+    {
+      "id": "download-bar",
+      "name": "液态下载进度条",
+      "names": {
+        "en": "Liquid Download Bar",
+        "zh-Hans": "液态下载进度条",
+        "ja": "リキッドDLバー",
+        "ru": "Жидкая шкала загрузки",
+        "ko": "리퀴드 다운로드 바"
+      },
+      "version": "3.0.0",
+      "author": "LanPlayer Official",
+      "description": "纯 JSC 冰蓝液态流光进度条演示与下载类插件起步模板",
+      "descriptions": {
+        "en": "Ice-blue obsidian liquid conduit showcase & starter template for download-progress plugins",
+        "zh-Hans": "冰蓝液态注水管演示与下载进度类插件起步模板",
+        "ja": "氷青リキッド演出のデモ兼ダウンロード進捗プラグインの雛形",
+        "ru": "Демонстрация жидкой шкалы и шаблон для плагинов загрузок",
+        "ko": "아이스 블루 리퀴드 진행률 데모 및 다운로드 플러그인 스타터 템플릿"
+      },
+      "mode": "jsc",
+      "layer": "stage",
+      "symbol": "arrow.down.circle.fill",
+      "accentHex": "#38BDF8",
+      "official": true,
+      "autoInstall": false,
+      "defaultEnabled": false,
+      "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
+      "sha256": "d739cadbcc22272030fcb4293144e16970545b0a56c20afd070089b02c33e7ae",
+      "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar",
+      "permissions": [
+        "storage"
+      ]
+    }
+  ]
+}

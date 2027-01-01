@@ -1,0 +1,35 @@
+{
+  "id": "sky-atmosphere",
+  "name": "天窗气象与月相",
+  "names": {
+    "en": "Skylight Atmosphere",
+    "zh-Hans": "天窗气象与月相",
+    "ja": "スカイライト気象・月齢",
+    "ru": "Небо, погода и луна",
+    "ko": "스카이라이트 날씨 및 달 위상"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "纯 JSC 背景层画布插件：基于原生 Canvas 原语自绘晴夜星月、细雨、冬雪与晚霞（内核零天气代码）",
+  "descriptions": {
+    "en": "Live weather, day/night light, seasonal particles & true synodic moon phase driving the Kernel Sky Canvas",
+    "zh-Hans": "实时天气、昼夜光影、四季微物与精确天文月相（独立背景层插件，卸载即零联网零粒子）",
+    "ja": "リアルタイム天気・昼夜光影・四季の演出・正確な月齢（着脱可能な背景プラグイン）",
+    "ru": "Погода, свет дня и ночи, сезоны и точная фаза луны (удаляемый фоновый плагин)",
+    "ko": "실시간 날씨, 주야 빛, 계절 입자 및 정확한 달 위상 (제거 가능한 배경 플러그인)"
+  },
+  "mode": "jsc",
+  "layer": "backdrop",
+  "symbol": "moon.stars.fill",
+  "accentHex": "#93C5FD",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere/releases/download/v3.0.0/sky-atmosphere-3.0.0.lanplugin.zip",
+  "sha256": "5cb98cbc63eaa7f0c339a31edab206a15d6be40b864b4a5532b293cf564c3fab",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-sky-atmosphere",
+  "permissions": [
+    "net",
+    "storage"
+  ]
+}

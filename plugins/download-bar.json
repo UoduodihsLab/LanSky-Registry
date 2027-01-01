@@ -1,0 +1,34 @@
+{
+  "id": "download-bar",
+  "name": "液态下载进度条",
+  "names": {
+    "en": "Liquid Download Bar",
+    "zh-Hans": "液态下载进度条",
+    "ja": "リキッドDLバー",
+    "ru": "Жидкая шкала загрузки",
+    "ko": "리퀴드 다운로드 바"
+  },
+  "version": "3.0.0",
+  "author": "LanPlayer Official",
+  "description": "纯 JSC 冰蓝液态流光进度条演示与下载类插件起步模板",
+  "descriptions": {
+    "en": "Ice-blue obsidian liquid conduit showcase & starter template for download-progress plugins",
+    "zh-Hans": "冰蓝液态注水管演示与下载进度类插件起步模板",
+    "ja": "氷青リキッド演出のデモ兼ダウンロード進捗プラグインの雛形",
+    "ru": "Демонстрация жидкой шкалы и шаблон для плагинов загрузок",
+    "ko": "아이스 블루 리퀴드 진행률 데모 및 다운로드 플러그인 스타터 템플릿"
+  },
+  "mode": "jsc",
+  "layer": "stage",
+  "symbol": "arrow.down.circle.fill",
+  "accentHex": "#38BDF8",
+  "official": true,
+  "autoInstall": false,
+  "defaultEnabled": false,
+  "downloadUrl": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar/releases/download/v3.0.0/download-bar-3.0.0.lanplugin.zip",
+  "sha256": "d739cadbcc22272030fcb4293144e16970545b0a56c20afd070089b02c33e7ae",
+  "homepage": "https://github.com/UoduodihsLab/lanplayer-plugin-download-bar",
+  "permissions": [
+    "storage"
+  ]
+}

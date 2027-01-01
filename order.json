@@ -1,0 +1,12 @@
+{
+  "name": "LanPlayer Official Plugin Registry",
+  "order": [
+    "local-music",
+    "sky-atmosphere",
+    "token-burning",
+    "market",
+    "mac-pulse",
+    "pomodoro-zen",
+    "download-bar"
+  ]
+}
