@@ -12,7 +12,7 @@
         "ru": "Локальный Lossless",
         "ko": "로컬 무손실 음악"
       },
-      "version": "3.2.1",
+      "version": "3.3.0",
       "author": "LanSky Official",
       "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
       "descriptions": {
@@ -29,8 +29,8 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.2.1/lan-music-player-3.2.1.lanplugin.zip",
-      "sha256": "121e47bd506937780f2547815d0c667bdbebf63e9b74b716dccd177e7f16d094",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.3.0/lan-music-player-3.3.0.lanplugin.zip",
+      "sha256": "2c435af605b6bc0257afa8e633d10c34ab8562005ba6c6cd5ba13fd39e39708d",
       "homepage": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player",
       "permissions": [
         "audio",
