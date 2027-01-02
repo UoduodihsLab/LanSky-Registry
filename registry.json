@@ -12,12 +12,12 @@
         "ru": "Локальный Lossless",
         "ko": "로컬 무손실 음악"
       },
-      "version": "3.3.0",
+      "version": "3.4.0",
       "author": "LanSky Official",
-      "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、纯黑流光进度条与独立小人叠加、优雅双行流光歌词、高动态频谱、CoreAudio DAC 切换",
+      "description": "纯原生 Metal GPU 无损本地 & NAS 音乐播放器：零 JS 帧循环，全着色器流光进度条 / 立体声频谱与丝绸波形 / 封面声波光晕、双翼星尘歌词与 CoreAudio DAC 切换",
       "descriptions": {
-        "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
-        "zh-Hans": "本地与 NAS 无损音乐播放（FLAC/ALAC/WAV）、星尘歌词与实时频谱（可随时卸载替换）",
+        "en": "Local & NAS lossless music player (FLAC/ALAC/WAV) with native Metal GPU shaders, stereo spectrum/PCM wave, artwork corona & stardust .lrc lyrics",
+        "zh-Hans": "纯原生 Metal GPU 本地/NAS 无损音乐：全着色器进度条与立体声波形、封面声波光晕、星尘歌词与 DAC 切换",
         "ja": "ローカル / NAS ロスレス音楽・星屑歌詞・リアルタイム波形（着脱可能）",
         "ru": "Локальный и NAS Lossless-плеер, синхронная лирика и спектр (удаляемый плагин)",
         "ko": "로컬 / NAS 무손실 오디오, 별빛 가사 및 실시간 파형 (설치·제거 가능)"
@@ -29,8 +29,8 @@
       "official": true,
       "autoInstall": false,
       "defaultEnabled": false,
-      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.3.0/lan-music-player-3.3.0.lanplugin.zip",
-      "sha256": "2c435af605b6bc0257afa8e633d10c34ab8562005ba6c6cd5ba13fd39e39708d",
+      "downloadUrl": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player/releases/download/v3.4.0/lan-music-player-3.4.0.lanplugin.zip",
+      "sha256": "fe2f2f8ed61ba2a52e04d047923bc7e434d0e91fd1a416d52dcfb8c7dfa7a255",
       "homepage": "https://github.com/UoduodihsLab/lansky-plugin-lan-music-player",
       "permissions": [
         "audio",
