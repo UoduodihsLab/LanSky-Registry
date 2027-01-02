@@ -14,7 +14,7 @@
       },
       "version": "3.3.0",
       "author": "LanSky Official",
-      "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、自定义进度条风格与小人上传、同步歌词、CoreAudio DAC 切换",
+      "description": "纯 JSC 无损本地 & NAS 音乐播放器：内置可搜索歌单、纯黑流光进度条与独立小人叠加、优雅双行流光歌词、高动态频谱、CoreAudio DAC 切换",
       "descriptions": {
         "en": "Local & NAS lossless music player (FLAC/ALAC/WAV), stardust .lrc lyrics & live spectrum via Kernel Media HAL",
         "zh-Hans": "本地与 NAS 无损音乐播放（FLAC/ALAC/WAV）、星尘歌词与实时频谱（可随时卸载替换）",
